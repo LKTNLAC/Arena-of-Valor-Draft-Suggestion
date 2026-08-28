@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AOV Optimal Draft Assistant</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="app">
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header__brand">
+            <span class="brand__icon">⚔️</span>
+            <h1>AOV Optimal Draft Assistant</h1>
+        </div>
+        <div class="header__controls">
+            <div class="mode-switch">
+                <button class="mode-btn active" data-mode="rank">RANK 5V5</button>
+                <button class="mode-btn" data-mode="global">GLOBAL BAN/PICK</button>
+            </div>
+            <div class="patch-selector">
+                <label>PATCH</label>
+                <select id="patchSelect"></select>
+            </div>
+            <div class="side-selector">
+                <label>SIDE</label>
+                <select id="sideSelect">
+                    <option value="blue">BLUE</option>
+                    <option value="red">RED</option>
+                </select>
+            </div>
+            <div class="format-selector" id="formatSelector">
+                <label>FORMAT</label>
+                <select id="formatSelect">
+                    <option value="">--</option>
+                    <option value="BO3">BO3</option>
+                    <option value="BO5">BO5</option>
+                </select>
+            </div>
+            <div class="sandbox-toggle">
+                <label class="toggle-switch">
+                    <input type="checkbox" id="sandboxMode">
+                    <span class="toggle-slider"></span>
+                    <span class="toggle-label">🎮 FULL CONTROL</span>
+                </label>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+        <!-- LEFT: DRAFT BOARD -->
+        <section class="draft-board">
+            <div class="draft-board__teams">
+                <!-- BLUE TEAM -->
+                <div class="team-panel team-blue">
+                    <div class="team-panel__header">
+                        <span class="team-color blue"></span>
+                        <h3>BLUE TEAM</h3>
+                        <span class="team-score" id="blueScore">--</span>
+                    </div>
+                    <div class="team-panel__players" id="bluePlayers">
+                        <!-- Sẽ được render bởi JavaScript -->
+                    </div>
+                    <div class="team-panel__bans">
+                        <span class="ban-label">BANS</span>
+                        <div class="ban-slots">
+                            <div class="ban-slot" data-team="blue" data-index="0"></div>
+                            <div class="ban-slot" data-team="blue" data-index="1"></div>
+                            <div class="ban-slot" data-team="blue" data-index="2"></div>
+                            <div class="ban-slot" data-team="blue" data-index="3"></div>
+                            <div class="ban-slot" data-team="blue" data-index="4"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RED TEAM -->
+                <div class="team-panel team-red">
+                    <div class="team-panel__header">
+                        <span class="team-color red"></span>
+                        <h3>RED TEAM</h3>
+                        <span class="team-score" id="redScore">--</span>
+                    </div>
+                    <div class="team-panel__players" id="redPlayers">
+                        <!-- Sẽ được render bởi JavaScript -->
+                    </div>
+                    <div class="team-panel__bans">
+                        <span class="ban-label">BANS</span>
+                        <div class="ban-slots">
+                            <div class="ban-slot" data-team="red" data-index="0"></div>
+                            <div class="ban-slot" data-team="red" data-index="1"></div>
+                            <div class="ban-slot" data-team="red" data-index="2"></div>
+                            <div class="ban-slot" data-team="red" data-index="3"></div>
+                            <div class="ban-slot" data-team="red" data-index="4"></div>
+                        </div>
+                    </div>
+                </div>
+
+                
+            </div>
+
+            <!-- DRAFT ACTION INFO -->
+            <div class="draft-status">
+                <div class="status__phase" id="phaseDisplay">PHASE: BAN</div>
+                <div class="status__turn" id="turnDisplay">TURN: BLUE BAN 1</div>
+                <div class="status__game" id="gameDisplay">GAME: 1</div>
+            </div>
+
+            <!-- ACTION BUTTONS -->
+            <div class="draft-actions">
+                <button class="action-btn" id="actionBan" disabled>BAN</button>
+                <button class="action-btn" id="actionPick" disabled>PICK</button>
+                <button class="action-btn" id="actionSkip" disabled>SKIP BAN</button>
+                <button class="action-btn" id="actionNewGame" disabled>NEW GAME</button>
+                <button class="action-btn" id="actionUndo">↩ UNDO</button>
+                <button class="action-btn" id="actionReset">⟳ RESET</button>
+            </div>
+        </section>
+
+        <!-- RIGHT: RECOMMENDATION PANEL -->
+        <aside class="recommendation-panel">
+            <div class="rec__header">
+                <h2>RECOMMENDATION</h2>
+                <span class="rec__confidence" id="confidenceBadge">CONFIDENCE: --</span>
+            </div>
+
+            <!-- Recommendation List -->
+            <div class="rec__list" id="recList">
+                <div class="rec__empty">Chưa có dữ liệu draft</div>
+            </div>
+
+            <!-- Explanation -->
+            <div class="rec__explanation" id="recExplanation">
+                <h4>WHY?</h4>
+                <div id="explanationContent">Chọn hành động để xem giải thích.</div>
+            </div>
+
+            <!-- Draft Score -->
+            <div class="rec__score">
+                <div class="score-item">
+                    <span>YOUR DRAFT</span>
+                    <span class="score-value" id="yourScore">--</span>
+                </div>
+                <div class="score-item">
+                    <span>ENEMY DRAFT</span>
+                    <span class="score-value" id="enemyScore">--</span>
+                </div>
+                <div class="score-item advantage">
+                    <span>ADVANTAGE</span>
+                    <span class="score-value" id="advantageScore">--</span>
+                </div>
+            </div>
+
+            <!-- What-If -->
+            <div class="rec__whatif">
+                <h4>WHAT-IF ANALYSIS</h4>
+                <div class="whatif-input">
+                    <input type="text" id="whatifInput" placeholder='Ban "HeroName" hoặc Pick "HeroName"'>
+                    <button id="whatifBtn">▶</button>
+                </div>
+                <div id="whatifResult"></div>
+            </div>
+
+            <!-- Hero Pool -->
+            <div class="rec__pool">
+                <h4>AVAILABLE HEROES</h4>
+                <div class="pool-grid" id="poolGrid"></div>
+            </div>
+        </aside>
+    </main>
+</div>
+
+<!-- Scripts -->
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

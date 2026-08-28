@@ -1,0 +1,9 @@
+[
+    { "heroId": "thorne", "patch": "2025.01", "sampleSize": 85, "winRate": 56.5, "pickRate": 32.4, "banRate": 25.9, "tier": "S" },
+    { "heroId": "lauriel", "patch": "2025.01", "sampleSize": 72, "winRate": 58.3, "pickRate": 27.8, "banRate": 31.9, "tier": "S" },
+    { "heroId": "murad", "patch": "2025.01", "sampleSize": 55, "winRate": 52.7, "pickRate": 21.5, "banRate": 42.6, "tier": "A" },
+    { "heroId": "zuka", "patch": "2025.01", "sampleSize": 68, "winRate": 54.4, "pickRate": 26.9, "banRate": 18.5, "tier": "S" },
+    { "heroId": "tulen", "patch": "2025.01", "sampleSize": 60, "winRate": 55.0, "pickRate": 23.1, "banRate": 20.4, "tier": "A" },
+    { "heroId": "arum", "patch": "2025.01", "sampleSize": 70, "winRate": 57.1, "pickRate": 28.6, "banRate": 22.9, "tier": "S" },
+    { "heroId": "raz", "patch": "2025.01", "sampleSize": 58, "winRate": 53.4, "pickRate": 22.4, "banRate": 27.6, "tier": "A" }
+]
