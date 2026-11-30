@@ -1,0 +1,174 @@
+{
+  "meta": {
+    "description": "Thống kê số trận kết thúc theo mốc thời gian (phút) của từng giải",
+    "unit": "số trận",
+    "buckets": ["<10", "10-15", "15-20", "20-25", "25-30", ">30"]
+  },
+  "tournaments": [
+    {
+      "id": "WAPL26",
+      "name": "APL 2026 (Nữ)",
+      "totalGames": 52,
+      "matchLength": {
+        "<10": 4,
+        "10-15": 22,
+        "15-20": 20,
+        "20-25": 4,
+        "25-30": 2,
+        ">30": 0
+      },
+      "averageGameLengthMinutes": null,
+      "note": "Dữ liệu lấy trực tiếp từ file PicksBlue SideRed SideBansPicks & Bans.txt (52 games played). Không có số phút trung bình chính xác trong file gốc — chỉ có phân bố theo khoảng."
+    },
+    {
+      "id": "QOGW26",
+      "name": "QOGW26",
+      "totalGames": 56,
+      "matchLength": {
+        "<10": 3,
+        "10-15": 26,
+        "15-20": 12,
+        "20-25": 8,
+        "25-30": 3,
+        ">30": 4
+      },
+      "averageGameLengthMinutes": null,
+      "note": "Dữ liệu lấy trực tiếp từ file PicksBlue SideRed SideBansPicks & Bans.txt (56 games played). Không có số phút trung bình chính xác trong file gốc — chỉ có phân bố theo khoảng."
+    },
+    {
+      "id": "QOGS26",
+      "name": "QOGW26",
+      "totalGames": 50,
+      "matchLength": {
+        "<10": 2,
+        "10-15": 13,
+        "15-20": 25,
+        "20-25": 5,
+        "25-30": 4,
+        ">30": 1
+      },
+      "averageGameLengthMinutes": null,
+      "note": ""
+    },
+    {
+      "id": "GCSW26",
+      "name": "GCSW26",
+      "totalGames": 188,
+      "matchLength": {
+        "<10": 9,
+        "10-15": 66,
+        "15-20": 70,
+        "20-25": 31,
+        "25-30": 7,
+        ">30": 5
+      },
+      "averageGameLengthMinutes": null,
+      "note": ""
+    },
+    {
+      "id": "GCSS26",
+      "name": "GCSS26",
+      "totalGames": 196,
+      "matchLength": {
+        "<10": 9,
+        "10-15": 53,
+        "15-20": 88,
+        "20-25": 31,
+        "25-30": 10,
+        ">30": 5
+      },
+      "averageGameLengthMinutes": null,
+      "note": ""
+    },
+    {
+      "id": "RPLW26",
+      "name": "",
+      "totalGames": 307,
+      "matchLength": {
+        "<10": 20,
+        "10-15": 121,
+        "15-20": 99,
+        "20-25": 45,
+        "25-30": 17,
+        ">30": 5
+      },
+      "averageGameLengthMinutes": null,
+      "note": ""
+    },
+    {
+      "id": "RPLS26",
+      "name": "",
+      "totalGames": 291,
+      "matchLength": {
+        "<10": 21,
+        "10-15": 124,
+        "15-20": 103,
+        "20-25": 35,
+        "25-30": 4,
+        ">30": 4
+      },
+      "averageGameLengthMinutes": null,
+      "note": ""
+    },
+    {
+      "id": "AOGW26",
+      "name": "",
+      "totalGames": 327,
+      "matchLength": {
+        "<10": 31,
+        "10-15": 135,
+        "15-20": 107,
+        "20-25": 46,
+        "25-30": 4,
+        ">30": 4
+      },
+      "averageGameLengthMinutes": null,
+      "note": ""
+    },
+    {
+      "id": "AOGS26",
+      "name": "",
+      "totalGames": 298,
+      "matchLength": {
+        "<10": 25,
+        "10-15": 105,
+        "15-20": 99,
+        "20-25": 44,
+        "25-30": 15,
+        ">30": 10
+      },
+      "averageGameLengthMinutes": null,
+      "note": ""
+    },
+    {
+      "id": "APL26",
+      "name": "",
+      "totalGames": 172,
+      "matchLength": {
+        "<10": 13,
+        "10-15": 71,
+        "15-20": 57,
+        "20-25": 24,
+        "25-30": 6,
+        ">30": 1
+      },
+      "averageGameLengthMinutes": null,
+      "note": ""
+    },
+    {
+      "id": "AIC25",
+      "name": "",
+      "totalGames": 142,
+      "matchLength": {
+        "<10": 12,
+        "10-15": 51,
+        "15-20": 38,
+        "20-25": 27,
+        "25-30": 9,
+        ">30": 5
+      },
+      "averageGameLengthMinutes": null,
+      "note": ""
+    }
+  ]
+}
