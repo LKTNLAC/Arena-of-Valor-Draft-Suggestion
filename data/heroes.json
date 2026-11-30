@@ -33,6 +33,7 @@
     { "id": "dolia", "name": "Dolia", "roles": ["Mid", "Support"], "difficulty": 3, "tags": ["Magic", "Support"], "image": "Media/Dolia.jpg" },
     { "id": "dyadia", "name": "Dyadia", "roles": ["Support"], "difficulty": 3, "tags": ["Support", "Magic"], "image": "Media/Dyadia.jpg" },
     { "id": "edras", "name": "Edras", "roles": ["Top", "Jungle", "ADC"], "difficulty": 3, "tags": ["Fighter", "Burst"], "image": "Media/Edras.jpg" },
+    { "id": "evita", "name": "Evita", "roles": ["Mid"], "difficulty": 3, "tags": ["", ""], "image": "Media/Evita.jpg" },
     { "id": "elandorr", "name": "Elandorr", "roles": ["Jungle", "ADC"], "difficulty": 4, "tags": ["Assassin", "Burst"], "image": "Media/Elandorr.jpg" },
     { "id": "elsu", "name": "Elsu", "roles": ["ADC"], "difficulty": 4, "tags": ["Long Range", "Burst"], "image": "Media/Elsu.jpg" },
     { "id": "enzo", "name": "Enzo", "roles": ["Jungle", "Support"], "difficulty": 4, "tags": ["Assassin", "Crowd Control"], "image": "Media/Enzo.jpg" },
